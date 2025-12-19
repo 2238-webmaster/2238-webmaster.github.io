@@ -1,0 +1,299 @@
+body {
+    box-sizing: border-box;
+    margin: 0;
+    min-height: 100vh;
+
+    background-image: linear-gradient(to bottom right, #090A1A, #344E89, #a0c4ff);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: 'Cairo Play', sans-serif;
+    color: white;
+}
+
+h2 {
+    margin: 20px 65px;
+    font-style: italic;
+}
+
+p {
+    margin: 20px 40px;
+}
+
+.navbar {
+    background-color: rgba(141, 144, 227, 0.25);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0px 20px;
+    border-radius: 20px;
+    margin: 35px 70px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px 0 rgba(38, 51, 230, 0.6);
+}
+
+.websiteName {
+    color: white;
+    cursor: pointer;
+}
+
+.highlights {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 40px;
+    gap: 20px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgba(12, 19, 220, 0.2);
+    border-radius: 20px;
+}
+
+#resourceList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    padding: 40px 20px;
+    margin: 0 auto;
+    max-width: 1400px;
+}
+
+.resource-card {
+    flex: 1 1 300px;
+    max-width: 400px;
+    min-height: 220px;
+    background-color: rgba(141, 144, 227, 0.25);
+    color: white;
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px 0 rgba(38, 51, 230, 0.4);
+    text-align: left;
+}
+
+.suggestion-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgba(141, 144, 227, 0.25);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px 0 rgba(38, 51, 230, 0.4);
+    text-align: center;
+}
+
+.suggestion-container h2 {
+    margin-top: 0;
+}
+
+.suggestion-container p {
+    margin: 15px 0 5px 0;
+    text-align: left;
+}
+
+.suggestion-container input,
+.suggestion-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: none;
+    font-family: 'Cairo Play', sans-serif;
+    font-size: 16px;
+}
+
+.suggestion-container button {
+    padding: 12px 30px;
+    font-size: 18px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.suggestion-container button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+#message {
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 18px;
+    min-height: 40px;
+    text-align: center;
+}
+
+.history-section {
+    display: flex;
+    align-items: center;
+
+    gap: 40px;
+    margin: 50px 40px
+}
+
+.text-block, .image-block {
+    flex: 1;
+}
+
+.image-block img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(38, 51, 230, 0.6);
+}
+
+.text-block p {
+    margin: 0 0 20px 0;
+}
+
+.history-section:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+section:has(#searchInput) {
+    padding: 20px 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#searchInput, #categorySelect {
+    background: rgba(141, 144, 227, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px 0 rgba(38, 51, 230, 0.6);
+    border-radius: 25px;
+    color: white;
+    
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: 'Cairo Play', sans-serif;
+    
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#searchInput::placeholder {
+    color: white;
+}
+
+#searchInput:focus, #categorySelect:focus {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px 0 rgba(38, 51, 230, 0.6);
+    background: rgba(12, 19, 220, 0.2);
+}
+
+#categorySelect option {
+    background-color: #202082;
+    color: white;
+}
+
+.resources-links {
+    margin: 20px;
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.resources-links:hover {
+    background-color: rgba(12, 19, 220, 0.2);
+    border-radius: 20px;
+    
+}
+
+@media (max-width: 768px) {
+    .resource-card {
+        flex: 0 0 280px;
+    }
+    
+    .navbar {
+        margin: 10px;
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 10px;
+    }
+    
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .navbar ul li a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .history-section, .history-section:nth-child(even) {
+        flex-direction: column;
+        margin: 20px 15px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .text-block, .image-block {
+        width: 100%;
+    }
+
+    #resourceList {
+        padding: 20px 10px;
+        gap: 20px;
+    }
+
+    .resource-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .suggestion-container {
+        width: 90%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    h2 {
+        margin: 20px 15px;
+        font-size: 1.5rem;
+    }
+
+    p {
+        margin: 15px;
+        line-height: 1.6;
+    }
+
+    #searchInput, #categorySelect {
+        width: 100%;
+        max-width: none;
+        font-size: 14px; 
+    }
+
+    section:has(#searchInput) {
+        flex-direction: column;
+        padding: 10px;
+        margin: 20px;
+        gap: 15px;
+    }
+}
